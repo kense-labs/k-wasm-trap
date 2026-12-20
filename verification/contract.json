@@ -1,0 +1,8 @@
+{
+  "scope": "WASM 运行时陷阱诊断翻译器，将陷阱码与指令偏移映射为结构化诊断、可恢复性与退出码。",
+  "domain": "陷阱码 0..7 与指令偏移 -1..16 共 32 组陷阱诊断翻译校验。",
+  "mutant": [
+    "    let recoverable = trap_code == 5;",
+    "    let recoverable = trap_code >= 5;"
+  ]
+}
