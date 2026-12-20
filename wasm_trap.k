@@ -1,7 +1,7 @@
 namespace wasm_trap;
 
 import std;
-import .internal.core;
+import .internal.wasm_trap_core;
 
 struct TrapInfo {
     ok:          bool = false,
@@ -18,7 +18,7 @@ fn trap_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn translate_trap(trap_code: i64, pc: i64) -> TrapInfo {
-    let ec = core::trap_exit_code(trap_code);
+    let ec = wasm_trap_core::trap_exit_code(trap_code);
     if ec < 0 || pc < 0 {
         return TrapInfo { ok: false, rc: 1, .. };
     }

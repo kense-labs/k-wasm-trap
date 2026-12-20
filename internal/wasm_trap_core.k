@@ -1,4 +1,4 @@
-namespace core;
+namespace wasm_trap_core;
 
 import std;
 
