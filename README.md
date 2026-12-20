@@ -1,6 +1,6 @@
 # k-wasm-trap
 
-K1052 · 陷阱诊断 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1052 · 陷阱诊断 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 WASM 运行时陷阱诊断翻译器，将陷阱码与指令偏移映射为结构化诊断、可恢复性与退出码。
 
@@ -11,7 +11,7 @@ WASM 运行时陷阱诊断翻译器，将陷阱码与指令偏移映射为结构
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import wasm_trap;`：
 
 ```sh
-k add kense-labs/k-wasm-trap --version "^0.1.0"
+k add kense-labs/k-wasm-trap --version "^0.1.1"
 k lock
 k audit
 ```
