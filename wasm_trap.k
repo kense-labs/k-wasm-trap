@@ -12,12 +12,12 @@ struct TrapInfo {
     recoverable: bool = false,
 }
 
-fn trap_diagnostic(rc: i64) -> const u8[:] {
+inline fn trap_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "unknown WASM trap code or negative instruction offset";
 }
 
-fn translate_trap(trap_code: i64, pc: i64) -> TrapInfo {
+inline fn translate_trap(trap_code: i64, pc: i64) -> TrapInfo {
     let ec = wasm_trap_core::trap_exit_code(trap_code);
     if ec < 0 || pc < 0 {
         return TrapInfo { ok: false, rc: 1, .. };
